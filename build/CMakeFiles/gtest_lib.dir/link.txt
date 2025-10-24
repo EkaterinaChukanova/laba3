@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgtest_lib.a CMakeFiles/gtest_lib.dir/src/Figure.cpp.o CMakeFiles/gtest_lib.dir/src/Square.cpp.o CMakeFiles/gtest_lib.dir/src/Rectangle.cpp.o CMakeFiles/gtest_lib.dir/src/Trapezoid.cpp.o
+/usr/bin/ranlib libgtest_lib.a
